@@ -1,0 +1,128 @@
+Command: cmake -G Ninja -B C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=True C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/common/Kconfig.in:180: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:81: Choice symbol BT_ENC_KEY_SIZE_CTRL_VSC (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:88: Choice symbol BT_ENC_KEY_SIZE_CTRL_NONE (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/host/nimble/Kconfig.in:1124: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/controller/esp32c3/Kconfig.in:649: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_hw_support\./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_mm/Kconfig:20: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_system\./port/soc/esp32s3/Kconfig.memory:21: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/openthread/Kconfig:106: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:4: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_EN: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_EN, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_EN - last mapping is used
+NOTE: C:/esp/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:5: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_DIS: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_DIS, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_DIS - last mapping is used
+Loading defaults file C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig.defaults...
+NOTE: C:\Users\Valtteri\AppData\Local\Temp\kconfgen_tmp5nx4qd17:13: CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240 was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240
+NOTE: C:\Users\Valtteri\AppData\Local\Temp\kconfgen_tmp5nx4qd17:14: CONFIG_ESP32S3_DEFAULT_CPU_FREQ_MHZ was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ
+Loading defaults file C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig.defaults.esp32s3...
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished with notifications
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:23: LV_USE_DEMO_WIDGETS has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1090)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1090: LV_USE_DEMO_WIDGETS has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:23)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:27: LV_DEMO_WIDGETS_SLIDESHOW has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1093)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1093: LV_DEMO_WIDGETS_SLIDESHOW has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:27)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:32: LV_USE_DEMO_KEYPAD_AND_ENCODER has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1098)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1098: LV_USE_DEMO_KEYPAD_AND_ENCODER has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:32)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:36: LV_USE_DEMO_BENCHMARK has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1102)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1102: LV_USE_DEMO_BENCHMARK has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:36)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:40: LV_USE_DEMO_STRESS has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1110)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1110: LV_USE_DEMO_STRESS has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:40)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:44: LV_USE_DEMO_MUSIC has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1114)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:1114: LV_USE_DEMO_MUSIC has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:44)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:49: LV_FONT_MONTSERRAT_12 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:497)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:497: LV_FONT_MONTSERRAT_12 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:49)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:53: LV_FONT_MONTSERRAT_14 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:499)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:499: LV_FONT_MONTSERRAT_14 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:53)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:57: LV_FONT_MONTSERRAT_16 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:502)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\managed_components\lvgl__lvgl\Kconfig:502: LV_FONT_MONTSERRAT_16 has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:57)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:63: BT_ENABLED has multiple definitions (also at C:\esp\v6.1.1\esp-idf\components\bt\Kconfig:3)
+NOTE: C:\esp\v6.1.1\esp-idf\components\bt\Kconfig:3: BT_ENABLED has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:63)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:67: BT_BLE_50_FEATURES_SUPPORTED has multiple definitions (also at C:\esp\v6.1.1\esp-idf\components\bt\host\bluedroid\Kconfig.in:1579)
+NOTE: C:\esp\v6.1.1\esp-idf\components\bt\host\bluedroid\Kconfig.in:1579: BT_BLE_50_FEATURES_SUPPORTED has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:67)
+NOTE: C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:71: BT_BLE_42_FEATURES_SUPPORTED has multiple definitions (also at C:\esp\v6.1.1\esp-idf\components\bt\host\bluedroid\Kconfig.in:1853)
+NOTE: C:\esp\v6.1.1\esp-idf\components\bt\host\bluedroid\Kconfig.in:1853: BT_BLE_42_FEATURES_SUPPORTED has multiple definitions (also at C:\Users\Valtteri\Downloads\right-side-cluster-esp32s3-main\right-side-cluster-esp32s3-main\main\Kconfig.projbuild:71)
+HINT: Multiple definitions will have higher severity in the future. See https://docs.espressif.com/projects/esp-idf-kconfig/en/latest/kconfiglib/configuration-report.html#multiple-symbol-or-choice-definition
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_hw_support/Kconfig:400: ESP_INTR_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_libc/Kconfig:46: LIBC_MISC_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_rom/Kconfig:3: ESP_ROM_PRINT_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_stdio/Kconfig:150: ESP_CONSOLE_UART_BAUDRATE has user-set value 115200 from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/esp_timer/Kconfig:3: ESP_TIMER_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/log/Kconfig:79: LOG_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+NOTE: C:/esp/v6.1.1/esp-idf/components/spi_flash/Kconfig:178: SPI_FLASH_PLACE_FUNCTIONS_IN_IRAM has user-set value y from C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/sdkconfig but is not visible (disabled dependency)
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/include/apps_private'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/wpa_supplicant/src' belongs to component
+  wpa_supplicant but is being used by component esp_wifi.  It is recommended
+  to define the component dependency for esp_wifi on the component
+  wpa_supplicant, i.e.  'idf_component_register(...  PRIV_REQUIRES
+  wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and specify the
+  included directory as idf_component_register(...  PRIV_INCLUDE_DIRS <dir
+  relative to component>) in the CMakeLists.txt of component wpa_supplicant.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  'C:/esp/v6.1.1/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  C:/esp/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/esp/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
