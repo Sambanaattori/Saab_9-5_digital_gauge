@@ -39,12 +39,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/esp-idf/mbedtls/mbedtls/cmake_install.cmake")
+  include("C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/esp-idf/mbedtls/mbedtls/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/esp-idf/mbedtls/install_local_manifest.txt"
+  file(WRITE "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/esp-idf/mbedtls/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

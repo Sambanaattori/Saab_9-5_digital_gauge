@@ -1,3 +1,5 @@
+"-specs=C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader/specs/picolibc.specs"
+-D__PICOLIBC_ERRNO_FUNCTION=__errno
 -mlongcalls
 -fno-builtin-memcpy
 -fno-builtin-memset

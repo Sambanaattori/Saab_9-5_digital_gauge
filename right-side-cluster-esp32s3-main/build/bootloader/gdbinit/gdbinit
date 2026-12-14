@@ -1,2 +1,2 @@
-source C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader/gdbinit/symbols
-source C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader/gdbinit/connect
+source C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader/gdbinit/symbols
+source C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader/gdbinit/connect

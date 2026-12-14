@@ -10,18 +10,18 @@ if(NOT EXISTS "C:/esp/v6.1.1/esp-idf/components/bootloader/subproject")
   file(MAKE_DIRECTORY "C:/esp/v6.1.1/esp-idf/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader"
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix"
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/tmp"
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp"
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/src"
-  "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/tmp"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/src"
+  "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
+    file(MAKE_DIRECTORY "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
 endif()

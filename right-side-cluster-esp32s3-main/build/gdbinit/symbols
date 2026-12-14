@@ -13,8 +13,8 @@ end
 
 # Load bootloader symbols
 set confirm off
-    add-symbol-file C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/bootloader/bootloader.elf
+    add-symbol-file C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/bootloader/bootloader.elf
 set confirm on
 
 # Load application symbols
-file C:/Users/Valtteri/Downloads/right-side-cluster-esp32s3-main/right-side-cluster-esp32s3-main/build/Right-Side-Cluster-ESP32-S3.elf
+file C:/Users/Valtteri/Desktop/Harraste github/Saab_9-5_digital_gauge/right-side-cluster-esp32s3-main/build/Right-Side-Cluster-ESP32-S3.elf

@@ -217,3 +217,4 @@ $<TARGET_FILE:__idf_esp_lcd>
 $<TARGET_FILE:__idf_fatfs>
 $<TARGET_FILE:__idf_lvgl__lvgl>
 $<TARGET_FILE:__idf_esp_driver_ledc>
+$<TARGET_FILE:__idf_esp_driver_twai>

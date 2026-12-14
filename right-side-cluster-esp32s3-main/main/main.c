@@ -10,16 +10,26 @@
 #include "boot/boot_screen.h"
 #include "ui/screens/ui_Screen1.h"
 #include "ui/ui.h"
-#include "driver/uart.h"
+//#include "driver/uart.h"
+#include "esp_twai_onchip.h"
+#include "esp_twai.h"
+#include "freertos/queue.h"
 #include "esp_log.h"
 #include <string.h>
 #include <stdint.h>
 #include <math.h>
 
-
+/*
 #define UART_PORT      UART_NUM_1
 #define UART_RX_PIN    44
 #define UART_BAUD      2000000
+*/
+
+#define TWAI_TX_PIN         GPIO_NUM_43
+#define TWAI_RX_PIN         GPIO_NUM_44
+#define TWAI_BITRATE_HZ     500000
+#define CAN_ID_GAUGE_1      0x1A0
+
 
 #define SOF_BYTE       0xA5
 #define PKT_LEN        26
@@ -31,6 +41,10 @@
 #define AFR_RICH_WARN        10.5
 #define AFR_LEAN_WARN        11.9
 static const char *TAG = "RX";
+
+static twai_node_handle_t g_twai_node = NULL;
+static QueueHandle_t g_can_rx_queue = NULL;
+
 
 static lv_color_t green_color;
 static lv_color_t red_color;
@@ -68,7 +82,7 @@ static void format_lap_time(uint64_t ms, char *buf){
     }
 
 }
-
+/*
 static uint16_t crc16_ccitt(const uint8_t *data, uint16_t len){
     uint16_t crc = 0xFFFF;
     for (int i = 0; i < len; i++) {
@@ -157,7 +171,7 @@ static void uart_rx_task(void *arg){
         }
     }
 }
-
+*/
 
 static inline int map_int(int x,int in_min, int in_max, int out_min, int out_max){
     return (x - in_min) * (out_max - out_min)
@@ -256,6 +270,80 @@ void gauge_timer(lv_timer_t * t){
     update_gauge_values();
 }
 
+static bool IRAM_ATTR twai_on_rx_done(twai_node_handle_t node_hdl,
+                                     const twai_rx_done_event_data_t *edata,
+                                     void *user_ctx) {
+    uint8_t data_buf[8] = {0};
+    twai_frame_t rx_frame = {
+        .buffer = data_buf,
+        .buffer_len = sizeof(data_buf),
+    };
+
+    BaseType_t high_task_woken = pdFALSE;
+    if (twai_node_receive_from_isr(node_hdl, &rx_frame) == ESP_OK && g_can_rx_queue != NULL) {
+        xQueueSendFromISR(g_can_rx_queue, &rx_frame, &high_task_woken);
+    }
+    return high_task_woken == pdTRUE;
+}
+
+static void decode_can_frame(const twai_frame_t *frame) {
+    if (frame->header.id == CAN_ID_GAUGE_1 && frame->header.dlc >= 4) {
+        // Example scaling — adjust byte positions and math to match your CAN ID layout
+        uint16_t raw_afr = ((uint16_t)frame->buffer[0] << 8) | frame->buffer[1];
+        int16_t raw_boost = (int16_t)(((uint16_t)frame->buffer[2] << 8) | frame->buffer[3]);
+
+        g_afr = raw_afr * 0.1f;
+        g_boost = raw_boost * 0.1f;
+    }
+
+    #if ENABLE_LOGS
+    ESP_LOGI(TAG, "RX ID 0x%03lX DLC %u",
+             (unsigned long)frame->header.id,
+             (unsigned int)frame->header.dlc);
+    #endif
+}
+
+static void twai_rx_task(void *arg) {
+    twai_frame_t frame;
+
+    while (1) {
+        if (xQueueReceive(g_can_rx_queue, &frame, portMAX_DELAY) == pdTRUE) {
+            decode_can_frame(&frame);
+        }
+    }
+}
+
+static void twai_init(void) {
+    g_can_rx_queue = xQueueCreate(32, sizeof(twai_frame_t));
+    configASSERT(g_can_rx_queue != NULL);
+
+    twai_onchip_node_config_t node_cfg = {
+        .io_cfg = {
+            .tx = TWAI_TX_PIN,
+            .rx = TWAI_RX_PIN,
+            .quanta_clk_out = GPIO_NUM_NC,
+            .bus_off_indicator = GPIO_NUM_NC,
+        },
+        .clk_src = TWAI_CLK_SRC_DEFAULT,
+        .bit_timing = {
+            .bitrate = TWAI_BITRATE_HZ,
+        },
+        .tx_queue_depth = 5,
+        .intr_priority = 0,
+        .flags = {
+            // Enable .enable_listen_only = true while bench-testing safely on the car bus
+            .enable_listen_only = true,
+        },
+    };
+
+    ESP_ERROR_CHECK(twai_new_node_onchip(&node_cfg, &g_twai_node));
+
+    twai_event_callbacks_t cbs = {
+        .on_rx_done = twai_on_rx_done,
+    };
+    ESP_ERROR_CHECK(twai_node_register_event_callbacks(g_twai_node, &cbs, NULL));
+    ESP_ERROR_CHECK(twai_node_enable(g_twai_node));
+}
 
 void app_main(void){   
     I2C_Init();
@@ -265,14 +353,13 @@ void app_main(void){
     LVGL_Init();
 
     init_label_styles();
-
     ui_init();
 
-    uart_init();
+    twai_init();
 
     xTaskCreate(
-        uart_rx_task,
-        "uart_rx",
+        twai_rx_task,
+        "twai_rx",
         4096,
         NULL,
         10,
